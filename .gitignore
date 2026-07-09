@@ -1,0 +1,5 @@
+*.o
+airline_system
+test
+core
+.vscode/
